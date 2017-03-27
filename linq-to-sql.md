@@ -9,3 +9,5 @@ Enumerable.asQueryable('tableName', sqlProvider).select(v => v.id);
 
 Enumerable('tableName', sqlProvider).select(v => v.id);
 ```
+
+use Expression
