@@ -1,13 +1,13 @@
 in C#
 ```C#
 from v in table select v.id;
+from v in table where v.type == 'teacher' select v.name;
 ```
 
 in linq-js
 ```javascript
-Enumerable.asQueryable('tableName', sqlProvider).select(v => v.id);
-
-Enumerable('tableName', sqlProvider).select(v => v.id);
+from.v.in(table).select.v.id.toArray();
+from.v.in(table).where(v.type == 'teacher').select v.name.toArray();
 ```
 
 use Expression
